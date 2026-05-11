@@ -16,18 +16,14 @@ export default function Home() {
     <div className="flex flex-col space-y-8 pt-4">
       
       {/* HEADER TECH */}
-      <header className="px-2 flex justify-between items-end">
-        <div>
-          <p className="text-[10px] font-black text-blue-600 uppercase tracking-[0.5em] mb-2">Stato_Sistema</p>
-          <h1 className="text-6xl font-[1000] tracking-[-0.05em] leading-[0.85] text-gray-950">
-            Work<br />Flow<span className="text-blue-600">.</span>
+      <header className="px-2 flex flex-col items-center justify-center">
+        <div className="flex flex-col items-center text-center">
+          <p className="text-[10px] font-black text-blue-600 uppercase tracking-[0.5em] mb-2">
+            Stato_Sistema
+          </p>
+          <h1 className="text-6xl font-[1000] tracking-[-0.05em] leading-[0.85] text-gray-950 italic">
+            Work Flow<span className="text-blue-600">.</span>
           </h1>
-        </div>
-        <div className="flex flex-col items-end">
-           <div className="w-12 h-1.5 bg-gray-100 rounded-full overflow-hidden">
-              <div className="h-full bg-blue-600 animate-[loading_2s_ease-in-out_infinite]" style={{width: '40%'}} />
-           </div>
-           <span className="text-[8px] font-black text-gray-300 uppercase tracking-tighter mt-1">Operativo</span>
         </div>
       </header>
 
@@ -112,7 +108,7 @@ export default function Home() {
       {/* NAVIGAZIONE INFERIORE */}
       <nav className="flex gap-4 px-1 pt-2">
         <Link href="/task" className="flex-1 bg-white border border-gray-100 h-20 rounded-[2.2rem] flex flex-col items-center justify-center gap-1 shadow-sm hover:border-blue-400 transition-all active:scale-95 group">
-          <span className="text-[10px] font-black uppercase tracking-[0.2em] text-gray-950">Archivio</span>
+          <span className="text-[15px] font-black uppercase tracking-[0.2em] text-gray-950">Archivio</span>
           <span className="text-[8px] font-bold text-gray-300 group-hover:text-blue-500 transition-colors tracking-widest">Accesso_Dati</span>
         </Link>
         

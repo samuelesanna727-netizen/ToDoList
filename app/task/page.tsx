@@ -44,7 +44,7 @@ export default function TaskPage() {
   };
 
   return (
-    <div className="flex flex-col pb-10 pt-2 relative min-h-screen px-4 max-w-md mx-auto">
+    <div className="flex flex-col pb-28 pt-2 relative min-h-screen px-4 max-w-md mx-auto">
       
       {/* MODALITÀ FOCUS (OVERLAY) */}
       {expandedId && (
@@ -187,9 +187,7 @@ export default function TaskPage() {
         </section>
       )}
 
-      {/* TASTO FLUTTUANTE NUOVO TASK */}
-{/* FLOATING BUTTON DENTRO LA CARD */}
-      <div className="absolute -bottom-6 left-0 right-0 flex justify-center pointer-events-none">
+      <div className="fixed bottom-5 left-0 right-0 flex justify-center z-50 pointer-events-none">
         <Link
           href="/new-task"
           className="pointer-events-auto group relative h-12 w-12 rounded-full bg-gray-950 flex items-center justify-center shadow-lg hover:scale-105 active:scale-95 transition-all duration-300 overflow-hidden border-2 border-white"
