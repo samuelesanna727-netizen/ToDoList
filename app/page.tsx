@@ -18,7 +18,7 @@ export default function Home() {
       <header className="px-2">
         <p className="text-[10px] font-black text-blue-600 uppercase tracking-[0.4em] mb-1">Overview</p>
         <h1 className="text-5xl font-[1000] tracking-tighter leading-none bg-gradient-to-r from-gray-900 via-gray-700 to-blue-600 bg-clip-text text-transparent">
-          Il tuo <br /> Mondo.
+          Work <br /> Flow.
         </h1>
       </header>
 
